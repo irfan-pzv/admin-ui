@@ -1,12 +1,12 @@
-import AuthLayout from "../components/Layouts/AuthLayout";
-import FormSignIn from "../components/Fragments/FormSignIn";
+import TemplateCenter from "../latihan/templates/TemplateCenter";
+import OrganismLoginPanel from "../latihan/organisms/OrganismLoginPanel";
 
-function SignInPage() {
+const SignIn = () => {
   return (
-    <AuthLayout>
-      <FormSignIn />
-    </AuthLayout>
+    <TemplateCenter>
+      <OrganismLoginPanel />
+    </TemplateCenter>
   );
-}
+};
 
-export default SignInPage;
+export default SignIn;

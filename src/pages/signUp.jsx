@@ -1,12 +1,12 @@
-import AuthLayout from "../components/Layouts/AuthLayout";
-import FormSignUp from "../components/Fragments/FormSignUp";
+import TemplateCenter from "../latihan/templates/TemplateCenter";
+import OrganismRegisterPanel from "../latihan/organisms/OrganismRegisterPanel";
 
-function SignUpPage() {
+const SignUp = () => {
   return (
-    <AuthLayout>
-      <FormSignUp />
-    </AuthLayout>
+    <TemplateCenter>
+      <OrganismRegisterPanel />
+    </TemplateCenter>
   );
-}
+};
 
-export default SignUpPage;
+export default SignUp;
