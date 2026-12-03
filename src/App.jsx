@@ -1,6 +1,6 @@
 import "./App.css";
 import SignInPage from "./pages/SignIn";
-import SignUpPage from "./pages/SignUp";
+import SignUpPage from "./pages/signUp";
 import ErrorPage from "./pages/error";
 import DashboardPage from "./pages/dashboard";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
