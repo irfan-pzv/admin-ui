@@ -1,11 +1,11 @@
-import TemplateCenter from "../latihan/templates/TemplateCenter";
-import OrganismLoginPanel from "../latihan/organisms/OrganismLoginPanel";
+import AuthLayout from "../components/Layouts/AuthLayout";
+import FormSignIn from "../components/Fragments/FormSignIn";
 
 const SignIn = () => {
   return (
-    <TemplateCenter>
-      <OrganismLoginPanel />
-    </TemplateCenter>
+    <AuthLayout>
+      <FormSignIn />
+    </AuthLayout>
   );
 };
 
